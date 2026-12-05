@@ -1,0 +1,22 @@
+GEP1316 ODEV 6 - OTOMATIK KONTROL OZETI
+Ogrenci: Huseyin Can Sevinc
+Ogrenci No: 2483633
+Tarih: 1 Aralik 2026
+
+TEMA DUGMESI: PASS
+- Acik moddan koyu moda ve tekrar acik moda gecis dogrulandi.
+- aria-pressed ve dugme metni guncellendi.
+
+FORM DOGRULAMA: PASS
+- Bos ad alaninda yonlendirici uyari gosterildi.
+- ali@ gibi gecersiz e-posta girisinde uyari gosterildi.
+- Gecerli ornek giriste dogrulama basarili mesaji gosterildi.
+- Form verilerinin sunucuya gonderilmedigi veya saklanmadigi dogrulandi.
+
+RASTGELE UCUS NOTU: PASS
+- Düğme tıklanınca not alanı güncellendi.
+
+MOBIL GORUNUM: PASS
+- 390 px genislikte yatay tasma gozlenmedi.
+
+Not: Bunlar yerel tarayici testleridir. GitHub'a yukleme veya GitHub Pages yayini bu testlerin kapsamina dahil degildir.

@@ -23,6 +23,7 @@
         <a href="#odak-alanlari">Odak alanlarım</a>
         <a href="#projeler">Projeler</a>
         <a class="nav-cta" href="#iletisim">İletişim</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Koyu modu aç</button>
       </nav>
     </div>
   </header>
@@ -122,6 +123,10 @@
           <div><span class="strip-label">Öğrenme yaklaşımım</span><h3>Önce anla, sonra tasarla, test ederek geliştir.</h3></div>
           <p>Bir fikri uygulanabilir çözüme dönüştürürken dokümantasyon, ölçüm ve tekrar edilebilir sonuçlara önem veriyorum.</p>
         </div>
+        <div class="quote-tool" aria-labelledby="quote-tool-title">
+          <div><p class="section-kicker">Etkileşim / 03</p><h3 id="quote-tool-title">Rastgele uçuş notu</h3><p id="flight-tip" class="flight-tip" aria-live="polite">Bir uçuş planını incelerken hava durumu, rota ve performans kısıtlarını birlikte değerlendirmeyi unutma.</p></div>
+          <button class="button button-primary" id="new-tip" type="button">Yeni not göster <span aria-hidden="true">↻</span></button>
+        </div>
       </div>
     </section>
 
@@ -143,13 +148,13 @@
     <section class="section contact-section" id="iletisim" aria-labelledby="contact-title">
       <div class="container contact-grid">
         <div class="contact-copy"><p class="section-kicker">05 / İletişim</p><h2 id="contact-title">Bir fikir mi var?<br><span>Konuşalım.</span></h2><p>Havacılık, yazılım veya ortak proje fikirleri üzerine iletişim kurabilirsiniz.</p><a class="text-link contact-resource" href="https://developer.mozilla.org/tr/docs/Learn" target="_blank" rel="noreferrer">Web geliştirme kaynaklarını keşfet <span aria-hidden="true">↗</span></a></div>
-        <form class="contact-form" id="contact-form">
-          <div class="form-heading"><h3>Mesaj taslağı</h3><p>Bu form örnek arayüzdür; mesajlar sunucuya gönderilmez.</p></div>
-          <div class="form-field"><label for="name">Adınız</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Adınızı yazın" required></div>
-          <div class="form-field"><label for="email">E-posta adresiniz</label><input id="email" name="email" type="email" autocomplete="email" placeholder="ornek@posta.com" required></div>
-          <div class="form-field"><label for="message">Mesajınız</label><textarea id="message" name="message" rows="4" placeholder="Mesajınızı yazın" required></textarea></div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-heading"><h3>Mesaj taslağı</h3><p>Bu form demo arayüzüdür; mesajlar sunucuya gönderilmez. Lütfen hassas kişisel bilgi girmeyin.</p></div>
+          <div class="form-field"><label for="name">Adınız</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Adınızı yazın" aria-invalid="false"></div>
+          <div class="form-field"><label for="email">E-posta adresiniz</label><input id="email" name="email" type="email" autocomplete="email" placeholder="ornek@posta.com" aria-invalid="false"></div>
+          <div class="form-field"><label for="message">Mesajınız</label><textarea id="message" name="message" rows="4" placeholder="Mesajınızı yazın" aria-invalid="false"></textarea></div>
           <button class="button button-primary form-button" type="submit">Örnek gönderimi dene <span aria-hidden="true">→</span></button>
-          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
         </form>
       </div>
     </section>
