@@ -20,6 +20,7 @@ Bu depo, pilotaj ve bilgisayar mühendisliği alanlarını bir araya getiren, mo
 ├── screenshots/
 │   ├── desktop.png
 │   └── mobile.png
+└── GEP1316_Odev5_Huseyin_Can_Sevinc.pdf
 ```
 
 ## Yerel olarak çalıştırma
