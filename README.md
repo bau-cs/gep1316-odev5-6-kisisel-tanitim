@@ -60,17 +60,6 @@ Ardından `http://localhost:8000` adresini açın.
 - Rastgele uçuş notunun değişmesi.
 - 390 px mobil görünümde yatay taşma olmaması.
 
-## GitHub'a yükleme
-
-Ödev 5'te kullanılacak depo adıyla aynı depoyu güncelleyin: `gep1316-odev5-kisisel-tanitim`.
-
-1. Mevcut deponuzda `index.html`, `style.css` ve `script.js` dosyalarını bu sürümlerle değiştirin.
-2. `assets/` ve `screenshots/` klasörlerini de yükleyin.
-3. İki ödevin PDF raporlarını da depo kök dizinine ekleyebilirsiniz.
-4. GitHub Pages kullanacaksanız **Settings > Pages > Deploy from a branch > main > /(root)** adımlarını izleyin.
-
-GitHub deposu kullanıcı hesabında oluşturulmadığı için doğrulanmış bir depo bağlantısı bu dosyada verilmemiştir.
-
 ## Kaynaklar
 
 - MDN Web Docs: https://developer.mozilla.org/en-US/docs/Web/JavaScript
