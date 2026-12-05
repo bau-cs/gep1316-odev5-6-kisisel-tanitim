@@ -46,15 +46,6 @@ Ardından `http://localhost:8000` adresini açın.
 - Azaltılmış hareket tercihi `prefers-reduced-motion` ile dikkate alınır.
 - İletişim formu yalnızca örnek arayüzdür; herhangi bir sunucuya veri göndermez.
 
-## GitHub'a yükleme
-
-1. GitHub'da yeni bir **Public** depo oluşturun (örnek depo adı: `gep1316-odev5-kisisel-tanitim`).
-2. Bu klasörün içindeki dosya ve klasörleri deponun kök dizinine yükleyin.
-3. Depoda **Settings > Pages** bölümüne gidin.
-4. **Deploy from a branch** seçeneğini, `main` dalını ve `/(root)` klasörünü seçip kaydedin.
-5. GitHub Pages tarafından verilen canlı adresi doğruladıktan sonra ödev raporundaki depo bağlantısı alanına ekleyin.
-
-**GitHub depo bağlantısı:** Depo kullanıcı hesabında henüz oluşturulmadığı için bu alan bilerek boş bırakılmıştır. Gerçek depo adresi oluşturulduktan sonra eklenmelidir.
 
 ## Harici kaynak
 
