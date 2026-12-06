@@ -26,6 +26,7 @@ Bu depo, pilotaj ve bilgisayar mühendisliği alanlarını bir araya getiren mob
 │   └── odev6-form-success.png
 ├── GEP1316_Odev5_Huseyin_Can_Sevinc.pdf
 └── GEP1316_Odev6_Huseyin_Can_Sevinc.pdf
+└──GEP1316_Odev5_Huseyin_Can_Sevinc_GitHub_Paketi
 ```
 
 ## Ödev 6 etkileşimleri
